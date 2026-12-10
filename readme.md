@@ -1,0 +1,1 @@
+Assalamualaikum dunia tipu daya!!!
